@@ -1,0 +1,44 @@
+2026-11-28 17:28 UTC
+Linux 6.6.87.2-microsoft-standard-WSL2 x86_64
+g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+CXXFLAGS=-O3 -std=c++17 -Wall -Wextra -pedantic
+
+Source SHA-256 (as compiled)
+c9812c2a7b407eeb7b6d5e1ef40f1a6599d01af0b476b829dd9b26806c073602  verify.cpp
+3fb9df2d62fe4d4643d6cbc21c93fa6157c4b582362266e79f668f2991c22862  verify_forcing.cpp
+
+Exact obstruction at the literal endpoint
+$ g++ -O3 -std=c++17 -Wall -Wextra -pedantic verify.cpp -o /tmp/cap-six-primary
+$ /tmp/cap-six-primary 314 314
+cap=6 initial=0..5 target=314 cap_limit=314 outcome=UNSAT nodes=1423470889 max_used_sum=314
+exit status 0
+
+$ g++ -O3 -std=c++17 -Wall -Wextra -pedantic verify_forcing.cpp -o /tmp/cap-six-forcing
+$ /tmp/cap-six-forcing 314 314
+cap=6 initial=0..5 target=314 cap_limit=314 valid_masks=1152 feasible_masks=0 nodes=854816623 forced=359254281 binary=117245833
+exit status 0
+
+Independent ordered-pair recount for the 38-element witness in README.md
+range of elements 0..307
+histogram on indices 0..313: r=1:8 r=2:125 r=3:8 r=4:101 r=5:10 r=6:62
+r(314)=11
+first missing sum 320
+
+Auxiliary global-cap obstruction
+$ /tmp/cap-six-primary 266 450
+cap=6 initial=0..5 target=266 cap_limit=450 outcome=UNSAT nodes=1423467912 max_used_sum=398
+exit status 0
+
+$ /tmp/cap-six-forcing 266 532 308
+cap=6 initial=0..5 target=266 cap_limit=532 valid_masks=1 feasible_masks=0 nodes=5176285 forced=1896826 binary=692421
+exit status 0
+
+Additional cross-check at 350 in two stages
+$ /tmp/cap-six-forcing 266 350
+mask=8236 witness=0,1,2,3,4,5,8,9,11,19,23,25,35,36,46,51,60,65,73,80,89,96,109,119,128,140,149,162,175,188,201,214,227,240,253,
+cap=6 initial=0..5 target=266 cap_limit=350 valid_masks=1152 feasible_masks=1 nodes=849922584 forced=357279325 binary=116623737
+exit status 1 (witness at this stage)
+
+$ /tmp/cap-six-forcing 350 350 8236
+cap=6 initial=0..5 target=350 cap_limit=350 valid_masks=1 feasible_masks=0 nodes=9372655 forced=3823555 binary=1185639
+exit status 0

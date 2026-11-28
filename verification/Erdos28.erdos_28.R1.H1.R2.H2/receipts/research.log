@@ -1,0 +1,72 @@
+Build completed successfully (8987 jobs).
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+d6301243cfc5aee99519a8ae94007c315c33f28739d1257bea1b36c10ea72d1f  OMAReductions/R_Erdos28_erdos_28_R1.lean
+74204d4590b9f2814ba332a0a140dd86290d36a4110286dc4b97b9898ba3b4b1  OMAReductions/R_Erdos28_erdos_28_R1_H1_R2.lean
+9b9bc00a265c0cc6b539334f36644200449675fdfc447f711330aeee657302f9  OMAReductions/R_Erdos28_erdos_28_R1_H1_R1.lean
+34dff0828501ea6c0653c08abdbbf084ea46bdc40a6b427f7d7112c5713f8887  PublishedFirstSix.lean
+ce01c25aa5ba85138e09b43fb51f35d44c5d2cbefc38e275cb6bbd0f2d0e9da9  Equivalence.lean
+2d2e7ae0ba750f2a0683547e3cf9055036c990eebde8ef393dbd435d16e88694  PublishedBounds.lean
+7d63c7ef5df019b18f2f3d68dc163e05e20588ce475b7735cc81515c4cf42620  EverySumSearch.lean
+113be19ae78e83025a0fbbb48de6ab504c1cae9430257c78aa393cc3707c4509  EverySum.lean
+cea909ca272677ed9a883e824f542d3a0b620b5dd71e28274785c7579ae228fe  PrefixData.lean
+d1380b40bfa479b225bfa219cef224ab74323b1e174a710562e1a3522f4d4080  PrefixEight.lean
+0041cd52d142ee46c7f12a15b443ba0816625068ba92ef6a0ad040297b9bfa2c  Witness.lean
+09567a5c7c69f018336c4f7a5e1450ba7c396c9227fc53a193314ebcbfc4fdea  FirstSix.lean
+7a65d429a5626cb47ff011b2f52a80b11af1afa05f3781ece391037a4baef5b0  RootKernel.lean
+fe5f914a519c2e5f691b402eabefa1197b9de266ed4777b2aca1643b3b4262ab  RootSpectrum.lean
+92f88dcd97181c3593f58dc0befc45ce4c6e78ffcca9fe59699f79eb13705482  RootMoments.lean
+5b04f80d6ab79de09181e67cc9aa396f7aef21abbb4ffb7927ff2f4456fb6af1  LiteralScale.lean
+c3ecdbb4af7db951f90b1d4fffcb8b8fb13bd5cf037e312a544803b46e49270b  LiteralDensity.lean
+71a11eccaf9c3459221163bfd1f8da07f45e0a9b645eaf36c09e20a7736176b9  ForcedPairs.lean
+986fc3d760d6a3daa1c7235553ab5d749280983275b5264a31a44d90822cccac  UniqueSums.lean
+eb0c778540e7be2393c549faea93c25ce66abb9e39159063b9836fb09708fb3c  OneModulus.lean
+9076bbb5a0da4ecadf7e16fece36a02d935d6068350d9a27a6c1b3eb0c3b79a0  ModularLifts.lean
+5b81dc6861e7258dcdcf4f6b6f249d5abd045e6248e63a461936c00cfbf3f8f6  IntervalEnergy.lean
+d967de96caef59d964cfd4abd5df12e6646958468f335e38c8547486ccf0afba  CyclicHoles.lean
+2e0d866039ac6ed4b8843eb07d381f1b2f207b1af2fb94fa8dc48fdbd46149cb  FactorCriterion.lean
+818f3256f29c19f7a8b61ccfa85e508c65f3f7301c82f13d88cbd44b626dcb29  PrefixConstraints.lean
+3577292086c765345dff0f2e49b1f4f6f80de6aa696972d0321ebb9359061ab9  NeighborsScan.lean
+9e7754f68d8cf644f127df9c8bc8614f3827c1ea879af2a035981b8bb716d16b  Neighbors.lean
+b304601e570484d5b53f74beaf2d389263f3074d09d17741f2e20cd4532e719b  CapSixBridge.lean
+f38cee608f955f452e8c5ac2b6e8aaa5c507f0aef8fb5b3285aa33ce821755b7  CapSixWitness.lean
+'Astra.Erdos28.card_iff_conjecture' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Astra.Erdos28.fixed_start_iff_conjecture' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Astra.Erdos28.atScale_of_small_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Astra.Erdos28.atScale_of_small_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Astra.Erdos28.cutoff_529_of_table_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Astra.Erdos28.cutoff_657_of_table_seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Astra.Erdos28.EverySum.overflow_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Astra.Erdos28.EverySum.witness_through_37' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Astra.Erdos28.EverySum.overflow_nine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Astra.Erdos28.EverySum.witness_through_64' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Astra.Erdos28.CappedWindows.Witness.profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Astra.Erdos28.CappedWindows.Witness.next_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Astra.Erdos28.CappedWindows.Witness.cutoff_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Astra.Erdos28.CappedWindows.FirstSix.least_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Astra.Erdos28.CappedWindows.LiteralDensity.long_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Astra.Erdos28.CappedWindows.LiteralDensity.density_iff_first' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Astra.Erdos28.CappedWindows.LiteralDensity.density_iff_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Astra.Erdos28.CappedWindows.LiteralDensity.automatic_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Astra.Erdos28.CappedWindows.LiteralDensity.fixed_pair_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Astra.Erdos28.CappedWindows.LiteralDensity.fixed_six_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Astra.Erdos28.UniqueSums.two_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Astra.Erdos28.UniqueSums.common_sums' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Astra.Erdos28.FactorCriterion.direct_digits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Astra.Erdos28.FactorCriterion.not_h2_iff_large_factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Astra.Erdos28.FactorCriterion.h2_iff_factor_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Astra.Erdos28.PrefixConstraints.forced_nine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Astra.Erdos28.PrefixConstraints.extension_facet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Astra.Erdos28.Neighbors.possible_of_adjacent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Astra.Erdos28.Neighbors.witness_229' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Astra.Erdos28.CapSixWitness.local_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Astra.Erdos28.CapSixWitness.local_cutoff_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Astra.Erdos28.CapSixWitness.least_of_bounded_search' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel audit passed for 32 declarations.
+71 summands, 882 covered targets, 313 six-rich targets, R(882) = 10
+229 SAT 247707 160797
+[0, 1, 2, 3, 4, 5, 7, 8, 13, 14, 16, 17, 33, 34, 36, 37, 51, 52, 61, 62, 75, 76, 92, 93, 114, 115, 133, 134, 155, 156, 157, 178, 179, 196, 197, 214, 215, 219, 220]
+230 UNSAT 714198 467744
+229 SAT 3780457
+230 UNSAT 12468880
