@@ -1,0 +1,4 @@
+*.lean -text
+*.md text eol=lf
+*.py text eol=lf
+*.gz binary

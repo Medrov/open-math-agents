@@ -1,0 +1,48 @@
+{
+  "status": "independent exact-arithmetic computation outside Lean",
+  "orders": [
+    29,
+    100001
+  ],
+  "count": 99973,
+  "zero_residues": 0,
+  "previous_exact_matches": 63973,
+  "prime": 1000003,
+  "uncompressed_sha256": "7261d70150db47c3ac6c804bdcb5505a9ad146d76745af8b4478afe2e128157e",
+  "shared_bitmatrix_sha256": "3f831601cc96ed8ed397e1cc0201907dc1f6e9dbe81ad5e65b6c1c6e0443612f",
+  "checks": [
+    {
+      "block_size": 50000,
+      "parity": 0,
+      "modulus": 1000003,
+      "orders": 49986,
+      "checked_previous_orders": 31986,
+      "zero_residues": 0,
+      "product_tests": 2,
+      "seconds": 37.22948219999671,
+      "panel": 256,
+      "stripe": 512,
+      "device": "NVIDIA GeForce RTX 5060 Ti",
+      "driver": "610.88",
+      "numpy": "2.5.2",
+      "pyopencl": "2026.1.5"
+    },
+    {
+      "block_size": 50000,
+      "parity": 1,
+      "modulus": 1000003,
+      "orders": 49987,
+      "checked_previous_orders": 31987,
+      "zero_residues": 0,
+      "product_tests": 2,
+      "seconds": 34.93313359981403,
+      "panel": 256,
+      "stripe": 512,
+      "device": "NVIDIA GeForce RTX 5060 Ti",
+      "driver": "610.88",
+      "numpy": "2.5.2",
+      "pyopencl": "2026.1.5"
+    }
+  ],
+  "small_cross_check": "All 262,656 cells of the first 513 by 512 rectangle reproduced by an ordinary norm sieve; another 2,048 positions throughout the full rectangle checked by trial division."
+}

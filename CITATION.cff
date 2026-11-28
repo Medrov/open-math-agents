@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Please cite the commit and the named theorem used."
+title: "Partial results on Sun's prime-indicator determinant (OEIS A071524)"
+authors:
+  - name: "Medrov"
+    website: "https://github.com/Medrov"
+date-released: 2026-11-29
+url: "https://github.com/Medrov/open-math-agents/tree/research/a071524-partial-results"

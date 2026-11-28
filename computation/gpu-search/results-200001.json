@@ -1,0 +1,120 @@
+{
+  "status": "independent modular computation outside Lean",
+  "interval": [
+    29,
+    200001
+  ],
+  "verified": 199973,
+  "reference_last_order": 100001,
+  "missing": [],
+  "runs": [
+    {
+      "prime": 251,
+      "parity": 0,
+      "block_size": 100000,
+      "returncode": 0,
+      "certified": 99581,
+      "excluded": 405,
+      "seconds": 193.44000619999133,
+      "residue_file_sha256": "da11f27f3879c0bdee3b84dd6ca1e4ead74e4a0ee1038cf2e5a1d69d45ec7c38",
+      "product_tests": 2,
+      "device": "NVIDIA GeForce RTX 5060 Ti",
+      "driver": "610.88",
+      "pyopencl": "2026.1.5"
+    },
+    {
+      "prime": 251,
+      "parity": 1,
+      "block_size": 100000,
+      "returncode": 0,
+      "certified": 99585,
+      "excluded": 402,
+      "seconds": 194.07459659990855,
+      "residue_file_sha256": "a950cc5e8eb6cc99ff549c93d2e9c1bff4a7fa369c7d577a16f8f75fc8c7f6ff",
+      "product_tests": 2,
+      "device": "NVIDIA GeForce RTX 5060 Ti",
+      "driver": "610.88",
+      "pyopencl": "2026.1.5"
+    },
+    {
+      "prime": 241,
+      "parity": 0,
+      "block_size": 99817,
+      "returncode": 0,
+      "certified": 99380,
+      "excluded": 423,
+      "seconds": 204.73274849983864,
+      "residue_file_sha256": "41bb239acc02b1a38b1a41c627de3c806df03638c4a15e79993487432de40086",
+      "product_tests": 2,
+      "device": "NVIDIA GeForce RTX 5060 Ti",
+      "driver": "610.88",
+      "pyopencl": "2026.1.5"
+    },
+    {
+      "prime": 241,
+      "parity": 1,
+      "block_size": 99832,
+      "returncode": 0,
+      "certified": 99435,
+      "excluded": 384,
+      "seconds": 196.22265609982423,
+      "residue_file_sha256": "76bdc728e916cf5fc9c7695b4020cfdb02cf2b4a7424642d84bdffe17421dfbc",
+      "product_tests": 2,
+      "device": "NVIDIA GeForce RTX 5060 Ti",
+      "driver": "610.88",
+      "pyopencl": "2026.1.5"
+    },
+    {
+      "prime": 239,
+      "parity": 0,
+      "block_size": 85890,
+      "returncode": 0,
+      "certified": 85523,
+      "excluded": 353,
+      "seconds": 130.15554689988494,
+      "residue_file_sha256": "9a8e8ba3373275f7d46c26da8ec296abb2cd310e1adf050eb843b018d1662079",
+      "product_tests": 2,
+      "device": "NVIDIA GeForce RTX 5060 Ti",
+      "driver": "610.88",
+      "pyopencl": "2026.1.5"
+    }
+  ],
+  "columns": [
+    "original order",
+    "prime modulus",
+    "nonzero parity-block determinant residue"
+  ],
+  "uncompressed_sha256": "e1676fd1ca87b0bae7ee9f7758f38384b2f25f3aa802af17326bf4a565f41b24",
+  "shared_bitmatrix_sha256": "cc7d7a0f3369f20549d6aef6eea6d63ca989836d7373e044319cf39679114dc3",
+  "common_prime_indicators_checked": 2500050000,
+  "prior_residues_preserved": 99973,
+  "certificates_by_modulus": {
+    "239": 2,
+    "241": 406,
+    "251": 99592,
+    "1000003": 99973
+  },
+  "small_exact_crosscheck": {
+    "method": "fraction-free Bareiss on independently trial-divided integer entries",
+    "interval": [
+      29,
+      121
+    ],
+    "original_orders": 93,
+    "small_field_matches_by_run": {
+      "parity-0-m100000-p251": 46,
+      "parity-1-m100000-p251": 47,
+      "parity-0-m99817-p241": 46,
+      "parity-1-m99832-p241": 47,
+      "parity-0-m85890-p239": 46
+    }
+  },
+  "software_sources": {
+    "prime_rows.cpp": "d66b941431401a16f38d34e92d269cc7ab370f9a6c390f481a20056de73ff0bb",
+    "prime_window.hpp": "0ef1173f32d3fd22c437544e1bec2acd4c0c76a45f38e224cc0d640db87d20a8",
+    "search_opencl.py": "029ad578162484a43c7329eff3f4aae32af915594adc2f9a09f6d7afeb9742a0",
+    "panel.py": "d4fb6df6caa0dcc17d90595b5da0fa0005b17c1560274fdec13b3255fff98375",
+    "modular.cl": "da85e18c05987b18ec8d5332f174508b6584cf61b165555e865eff9947a015aa",
+    "cover_orders.py": "a3eee9ab316c0228a5880da035e9ec086ab97a7344d1a34c786efcab8c9e24c3"
+  }
+}
