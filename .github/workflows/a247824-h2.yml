@@ -1,0 +1,112 @@
+name: Verify the complete A247824 partial sieve
+on:
+  push:
+    branches: [astra/a247824-h2-client-run]
+    paths: [.github/workflows/a247824-h2.yml]
+permissions:
+  contents: read
+jobs:
+  verify:
+    name: Lean kernel · ${{ matrix.part }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 175
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [sieve, tails, complete-blocks]
+    env:
+      OMA_FC: /mnt/oma/fc
+      ELAN_HOME: /mnt/oma/elan
+      TARGET: OeisA247824.conjecture_2.R1.H1.R1.H2
+      PART: ${{ matrix.part }}
+      LEAN_NUM_THREADS: 2
+    steps:
+      - name: Check out the evidence revision
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: 99e2c32abcf53a21577c9ac505eb262158f62914
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /data/
+            /tools/
+            /verification/OeisA247824.conjecture_2.R1.H1.R1.H2/
+            /reductions/OeisA247824.conjecture_2.R1.lean
+            /reductions/OeisA247824.conjecture_2.R1.H1.R1.lean
+            /reductions/OeisA247824.conjecture_2.R1.H1.R1.H2.R*.lean
+            /proofs/OeisA247824.conjecture_2.R1.H1.R1.H2.R*.lean
+      - name: Verify all source and report hashes and the tree
+        run: python3 -B "verification/$TARGET/verify.py"
+      - name: Install the pinned Lean and Mathlib environment
+        run: |
+          set -euo pipefail
+          sudo mkdir -p /mnt/oma
+          sudo chown "$(id -u):$(id -g)" /mnt/oma
+          pin=$(python3 -c 'import json;print(json.load(open("data/catalog.json"))["meta"]["upstreamCommit"])')
+          git init -q "$OMA_FC"
+          git -C "$OMA_FC" remote add origin https://github.com/google-deepmind/formal-conjectures
+          git -C "$OMA_FC" fetch -q --depth 1 origin "$pin"
+          git -C "$OMA_FC" checkout -q FETCH_HEAD
+          test "$(git -C "$OMA_FC" rev-parse HEAD)" = 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+          curl -fsSL --retry 3 https://raw.githubusercontent.com/leanprover/elan/3cc76985a1becb3c03cd65c1c5007e6f186ae474/elan-init.sh -o "$RUNNER_TEMP/elan-init.sh"
+          sh "$RUNNER_TEMP/elan-init.sh" -y --default-toolchain none
+          echo "$ELAN_HOME/bin" >> "$GITHUB_PATH"
+          export PATH="$ELAN_HOME/bin:$PATH"
+          cd "$OMA_FC"
+          for attempt in 1 2 3; do
+            if lake exe cache get; then break; fi
+            if [ "$attempt" = 3 ]; then exit 1; fi
+            sleep 15
+          done
+          lean --version
+          lake build FormalConjecturesUtil FormalConjecturesForMathlib
+      - name: Replay the official checker and audit each theorem
+        shell: python
+        run: |
+          import json
+          import os
+          import subprocess
+          import sys
+          from pathlib import Path
+
+          target = os.environ["TARGET"]
+          part = os.environ["PART"]
+          report_dir = Path("verification") / target
+          sys.path.insert(0, str(report_dir))
+          from verify import validate_report
+
+          def group(problem):
+              if problem.startswith(target + ".R1.H2.R1.H2.R1"):
+                  return "tails"
+              if problem.startswith(target + ".R1.H2.R1.H3.R1"):
+                  return "complete-blocks"
+              return "sieve"
+
+          manifest = json.loads((report_dir / "manifest.json").read_bytes())
+          nodes = [n for n in manifest["nodes"] if group(n["problem"]) == part]
+          assert len(nodes) == 5
+          failed = []
+          with open(os.environ["GITHUB_STEP_SUMMARY"], "a") as summary:
+              print("| Proof or reduction | Kernel verdict |", file=summary)
+              print("|---|---|", file=summary)
+              for node in nodes:
+                  pid = node["problem"]
+                  print(f"::group::{pid}", flush=True)
+                  out = Path(os.environ["RUNNER_TEMP"]) / (pid + ".json")
+                  status = subprocess.run(["bash", "tools/check.sh", node["file"], str(out)])
+                  actual = json.loads(out.read_bytes()) if out.exists() else {}
+                  archived = json.loads((report_dir / "receipts" / (pid + ".json")).read_bytes())
+                  print(json.dumps(actual, ensure_ascii=False), flush=True)
+                  try:
+                      validate_report(node, actual)
+                      if actual.get("hypotheses") != archived.get("hypotheses") or status.returncode:
+                          raise ValueError("The checker exit code or hypotheses differ")
+                      outcome = "accepted"
+                  except (KeyError, ValueError) as error:
+                      outcome = actual.get("verdict", "missing")
+                      failed.append(pid)
+                      print(error, flush=True)
+                  print(f"| {pid} | {outcome} |", file=summary, flush=True)
+                  print("::endgroup::", flush=True)
+          if failed:
+              sys.exit("Unverified submissions: " + ", ".join(failed))
