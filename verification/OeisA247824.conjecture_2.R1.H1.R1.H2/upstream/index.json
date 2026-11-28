@@ -1,0 +1,50 @@
+{
+  "OeisA247824.conjecture_2.R1.H1.R1.H2.R1": {
+    "pr": 16352,
+    "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/16352",
+    "run_id": "46151907197",
+    "run_url": "https://github.com/lefttosolve2/open-math-agents/actions/runs/46151907197",
+    "completed_at": "2026-11-28T13:57:28Z",
+    "source_sha256": "d0e5dabd69da7c640e673b5e045c551b0ada95e5137b18f7f593ea6a3d01979a",
+    "github_blob": "2b9c0fc9511b8a1f131544fae058904f3daad609",
+    "head": "dd826804fb8351b505304ff77dbbcbda1944c932",
+    "receipt": "16352-46151907197.json",
+    "receipt_sha256": "3fd2b1787cdd4af42d02d66110c9d9b81992576c59ae60000f4002ef676f9702"
+  },
+  "OeisA247824.conjecture_2.R1.H1.R1.H2.R1.H1": {
+    "pr": 31601,
+    "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/31601",
+    "run_id": "46152390856",
+    "run_url": "https://github.com/lefttosolve2/open-math-agents/actions/runs/46152390856",
+    "completed_at": "2026-11-28T14:24:54Z",
+    "source_sha256": "7490bbc3b37a862bd1376ffc52ddf57d7a8d406c6da55ea5bcaad9e743c68aa5",
+    "github_blob": "5275bee76df99f221df4877a12d31594f4bed7be",
+    "head": "9338f4e6a2b9a0f43e1a5518fe6dd91d689be6b0",
+    "receipt": "31601-46152390856.json",
+    "receipt_sha256": "e4acf00b069d1ac9864ef2cf57c076f9e8ab7fc0a71f47c0cac967574c307eb0"
+  },
+  "OeisA247824.conjecture_2.R1.H1.R1.H2.R1.H2.R1": {
+    "pr": 31611,
+    "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/31611",
+    "run_id": "46152403421",
+    "run_url": "https://github.com/lefttosolve2/open-math-agents/actions/runs/46152403421",
+    "completed_at": "2026-11-28T14:05:14Z",
+    "source_sha256": "9412e939367bce7692269433d829079173e8a4fead652361eecd94debe9d0498",
+    "github_blob": "42de6288de106f65bfd713e894b2e43380ca2c83",
+    "head": "d5069541125ca759b245f1cec55f13227b1da763",
+    "receipt": "31611-46152403421.json",
+    "receipt_sha256": "6e5a6b119148028b1edf6f21fd621589e7ee03bbaeb570195ab4ca4ff85b1255"
+  },
+  "OeisA247824.conjecture_2.R1.H1.R1.H2.R1.H3": {
+    "pr": 31619,
+    "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/31619",
+    "run_id": "46152417572",
+    "run_url": "https://github.com/lefttosolve2/open-math-agents/actions/runs/46152417572",
+    "completed_at": "2026-11-28T14:07:24Z",
+    "source_sha256": "1acdc977828409a042a4e282f607dfff83fda39b6bcaefa387129027f106caf5",
+    "github_blob": "3e2003688e805ada63ce5ccc8c841f9ef22d91fa",
+    "head": "b44fea49764b58a134995696e51bfc8dfd84b9b1",
+    "receipt": "31619-46152417572.json",
+    "receipt_sha256": "42fc91ceace9faf6ad824948bbc0447bfbe36f8d89f0fe8ffffb667b9b196957"
+  }
+}

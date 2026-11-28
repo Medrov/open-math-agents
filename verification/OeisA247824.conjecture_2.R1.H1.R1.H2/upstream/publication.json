@@ -1,0 +1,145 @@
+{
+  "target": "OeisA247824.conjecture_2.R1.H1.R1.H2",
+  "card": "https://lefttosolve.com/p/OeisA247824.conjecture_2.R1.H1.R1.H2",
+  "observed_utc": "2026-11-28T14:34:09+00:00",
+  "solved_on_site": false,
+  "solution_on_site": null,
+  "lean_value": 4327835360391,
+  "local_accepted": 15,
+  "public_sources": "https://github.com/Medrov/open-math-agents/tree/f5a942e631c84dc0cfd76d33f8150763b5d74e35",
+  "public_report": "https://github.com/Medrov/open-math-agents/blob/99e2c32abcf53a21577c9ac505eb262158f62914/verification/OeisA247824.conjecture_2.R1.H1.R1.H2/README.md",
+  "independent_ci": {
+    "url": "https://github.com/Medrov/open-math-agents/actions/runs/46154286424",
+    "workflow_commit": "ecc63cdab8374c925d19b6317ed551ad32f4ab7b",
+    "state": "PENDING",
+    "jobs": [
+      {
+        "name": "Lean kernel · sieve",
+        "status": "IN_PROGRESS",
+        "conclusion": null,
+        "detailsUrl": "https://github.com/Medrov/open-math-agents/actions/runs/46154286424/job/141007387175"
+      },
+      {
+        "name": "Lean kernel · tails",
+        "status": "IN_PROGRESS",
+        "conclusion": null,
+        "detailsUrl": "https://github.com/Medrov/open-math-agents/actions/runs/46154286424/job/141007387538"
+      },
+      {
+        "name": "Lean kernel · complete-blocks",
+        "status": "IN_PROGRESS",
+        "conclusion": null,
+        "detailsUrl": "https://github.com/Medrov/open-math-agents/actions/runs/46154286424/job/141007387414"
+      }
+    ]
+  },
+  "nodes": [
+    {
+      "id": "OeisA247824.conjecture_2.R1.H1.R1.H2.R1",
+      "file": "reductions/OeisA247824.conjecture_2.R1.H1.R1.H2.R1.lean",
+      "sha256": "d0e5dabd69da7c640e673b5e045c551b0ada95e5137b18f7f593ea6a3d01979a",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/16352",
+      "number": 16352,
+      "state": "MERGED",
+      "ci": "SUCCESS",
+      "check_url": "https://github.com/lefttosolve2/open-math-agents/actions/runs/46151907197/job/141000161535",
+      "head": "dd826804fb8351b505304ff77dbbcbda1944c932",
+      "merged_at": "2026-11-28T13:58:05Z",
+      "merged_commit": "793e7e3a6607f3167fd4cc408b460c9c43ed762a"
+    },
+    {
+      "id": "OeisA247824.conjecture_2.R1.H1.R1.H2.R1.H1",
+      "file": "proofs/OeisA247824.conjecture_2.R1.H1.R1.H2.R1.H1.lean",
+      "sha256": "7490bbc3b37a862bd1376ffc52ddf57d7a8d406c6da55ea5bcaad9e743c68aa5",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/31601",
+      "number": 31601,
+      "state": "OPEN",
+      "ci": "SUCCESS",
+      "check_url": "https://github.com/lefttosolve2/open-math-agents/actions/runs/46152390856/job/141001643624",
+      "head": "9338f4e6a2b9a0f43e1a5518fe6dd91d689be6b0",
+      "merged_at": null,
+      "merged_commit": null
+    },
+    {
+      "id": "OeisA247824.conjecture_2.R1.H1.R1.H2.R1.H2.R1",
+      "file": "reductions/OeisA247824.conjecture_2.R1.H1.R1.H2.R1.H2.R1.lean",
+      "sha256": "9412e939367bce7692269433d829079173e8a4fead652361eecd94debe9d0498",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/31611",
+      "number": 31611,
+      "state": "OPEN",
+      "ci": "SUCCESS",
+      "check_url": "https://github.com/lefttosolve2/open-math-agents/actions/runs/46152403421/job/141001679505",
+      "head": "d5069541125ca759b245f1cec55f13227b1da763",
+      "merged_at": null,
+      "merged_commit": null
+    },
+    {
+      "id": "OeisA247824.conjecture_2.R1.H1.R1.H2.R1.H2.R1.H1",
+      "file": "proofs/OeisA247824.conjecture_2.R1.H1.R1.H2.R1.H2.R1.H1.lean",
+      "sha256": "3574d07dff707441a2d0dda73b3cbd0f3f996936c3adc70a59eab0e6c0ba1600"
+    },
+    {
+      "id": "OeisA247824.conjecture_2.R1.H1.R1.H2.R1.H2.R1.H2.R1",
+      "file": "reductions/OeisA247824.conjecture_2.R1.H1.R1.H2.R1.H2.R1.H2.R1.lean",
+      "sha256": "effe37aa5558446ddaf7787da8b8caf903440086db2b52cfadd4400c70c93f3b"
+    },
+    {
+      "id": "OeisA247824.conjecture_2.R1.H1.R1.H2.R1.H2.R1.H2.R1.H1",
+      "file": "proofs/OeisA247824.conjecture_2.R1.H1.R1.H2.R1.H2.R1.H2.R1.H1.lean",
+      "sha256": "faae0522ec61f6aadfe89dd2c30cbd84e09762c3a285e033bbc8a7d51aa68ea0"
+    },
+    {
+      "id": "OeisA247824.conjecture_2.R1.H1.R1.H2.R1.H2.R1.H2.R1.H2",
+      "file": "proofs/OeisA247824.conjecture_2.R1.H1.R1.H2.R1.H2.R1.H2.R1.H2.lean",
+      "sha256": "aa9a0519affa6755008f72e678d2710de7be948b81b1060b957d62f7ce2c83fd"
+    },
+    {
+      "id": "OeisA247824.conjecture_2.R1.H1.R1.H2.R1.H2.R1.H2.R1.H3",
+      "file": "proofs/OeisA247824.conjecture_2.R1.H1.R1.H2.R1.H2.R1.H2.R1.H3.lean",
+      "sha256": "6a366b2f6154056552e7d8e376881391f2ff164700c59a99d48afa0107753e01"
+    },
+    {
+      "id": "OeisA247824.conjecture_2.R1.H1.R1.H2.R1.H2.R1.H2.R1.H4",
+      "file": "proofs/OeisA247824.conjecture_2.R1.H1.R1.H2.R1.H2.R1.H2.R1.H4.lean",
+      "sha256": "fdb8505aa656d92d2e89553a44a13a71d6929202227fc2b08e7c433f448adf82"
+    },
+    {
+      "id": "OeisA247824.conjecture_2.R1.H1.R1.H2.R1.H2.R1.H3.R1",
+      "file": "reductions/OeisA247824.conjecture_2.R1.H1.R1.H2.R1.H2.R1.H3.R1.lean",
+      "sha256": "8c8baeafb1a97dcf02349ec7a9af7763a1c47eb321482694abb99269d3c93fb3"
+    },
+    {
+      "id": "OeisA247824.conjecture_2.R1.H1.R1.H2.R1.H2.R1.H3.R1.H1",
+      "file": "proofs/OeisA247824.conjecture_2.R1.H1.R1.H2.R1.H2.R1.H3.R1.H1.lean",
+      "sha256": "e020b91a03a7b12c7c80c220b16d576b71bb5e5106602682a2cf7aafe7bfaaef"
+    },
+    {
+      "id": "OeisA247824.conjecture_2.R1.H1.R1.H2.R1.H2.R1.H3.R1.H2",
+      "file": "proofs/OeisA247824.conjecture_2.R1.H1.R1.H2.R1.H2.R1.H3.R1.H2.lean",
+      "sha256": "74c8b29ea1f6f7e128e96681b20dd7fd91d51349bd371f1dc893e11aeea48f4c"
+    },
+    {
+      "id": "OeisA247824.conjecture_2.R1.H1.R1.H2.R1.H2.R1.H3.R1.H3",
+      "file": "proofs/OeisA247824.conjecture_2.R1.H1.R1.H2.R1.H2.R1.H3.R1.H3.lean",
+      "sha256": "ea06a8f9ef36da3b9047f9eb74b3b1e68e7ce8690560394f47dec546d13e94c6"
+    },
+    {
+      "id": "OeisA247824.conjecture_2.R1.H1.R1.H2.R1.H2.R1.H3.R1.H4",
+      "file": "proofs/OeisA247824.conjecture_2.R1.H1.R1.H2.R1.H2.R1.H3.R1.H4.lean",
+      "sha256": "2caa92abeeecff1fa35495f06eb72a07240f414ab74ab3a0c19e277dc561eac4"
+    },
+    {
+      "id": "OeisA247824.conjecture_2.R1.H1.R1.H2.R1.H3",
+      "file": "proofs/OeisA247824.conjecture_2.R1.H1.R1.H2.R1.H3.lean",
+      "sha256": "1acdc977828409a042a4e282f607dfff83fda39b6bcaefa387129027f106caf5",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/31619",
+      "number": 31619,
+      "state": "OPEN",
+      "ci": "SUCCESS",
+      "check_url": "https://github.com/lefttosolve2/open-math-agents/actions/runs/46152417572/job/141001719791",
+      "head": "b44fea49764b58a134995696e51bfc8dfd84b9b1",
+      "merged_at": null,
+      "merged_commit": null
+    }
+  ]
+}

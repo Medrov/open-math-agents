@@ -1,5 +1,9 @@
 # A247824 · partial Legendre sieve at 81,744,924,555,066
 
+The upstream snapshot at 2026-11-28T14:34:09+00:00 records 4 accepted checker reports and 1 merged submission. The archive contains the full mathematical proof. [Live card](https://lefttosolve.com/p/OeisA247824.conjecture_2.R1.H1.R1.H2) · [Upstream verification register](upstream/index.json)
+
+[Download the compact proof archive](A247824-H2.zip) · [Инструкция на русском](README.ru.md)
+
 The finite sieve in the linked Left to Solve hypothesis evaluates to **4,327,835,360,391**. Here φ(x, a) counts the positive integers up to x divisible by none of the first a primes. With y = 43,399 and a = π(y) = 4,525, the formal target is φ(x, a) + a. [Problem statement](https://lefttosolve.com/p/OeisA247824.conjecture_2.R1.H1.R1.H2) · [Original Lean definition](../../reductions/OeisA247824.conjecture_2.R1.H1.R1.lean) · [Upstream reduction PR](https://github.com/lefttosolve2/open-math-agents/pull/16352)
 
 | Hypothesis of the sieve reduction | Proven contribution to φ(x, a) |
