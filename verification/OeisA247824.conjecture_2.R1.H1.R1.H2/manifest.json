@@ -1,0 +1,112 @@
+{
+  "target": "OeisA247824.conjecture_2.R1.H1.R1.H2",
+  "value": 4327835360391,
+  "statement": "((List.range (43399+1)).filter (fun p => decide p.Prime)).reverse.foldr (fun (p : ℕ) (f : ℕ → ℕ) (t : ℕ) =>\n    if t < p then (if t = 0 then 0 else 1) else f t - f (t / p)) id 81744924555066 +\n    (Nat.primesLE 43399).card = 4327835360391",
+  "proof_source_revision": "f5a942e631c84dc0cfd76d33f8150763b5d74e35",
+  "toolchain": {
+    "lean": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "formal_conjectures_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+    "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "official_client_commit": "4c2860a69b4aa49c7e2541a0825f7b38c2722471"
+  },
+  "pinned_files": {
+    "tools/check.sh": "0eeca2d8a3e806c8b319362016b73d35bf916f3f17a9852483f1b25ba2843037",
+    "tools/lint.py": "0bb0ee4532ce85e1549f192d048623ccf562af545a140f5f517b61c5444f93f3",
+    "tools/oma_audit.lean": "a02f308e18dd140361e4a3f32d2f115dea2b9bcc8d699811cf9dcb8da32b506c",
+    "data/catalog.json": "ecb4877fc0a9c2e52f39d7cc76260a4a6370ce9fb2335839422d1422086a357f",
+    "reductions/OeisA247824.conjecture_2.R1.lean": "749a0a2f600bbdfc3467ba7168b55eeaa90fe453fb35b3f01dd50966e21f87c6",
+    "reductions/OeisA247824.conjecture_2.R1.H1.R1.lean": "f8391f09813aed87a81dbc93a90159cefe0060a43153ca6b379abb441ec72e07"
+  },
+  "nodes": [
+    {
+      "problem": "OeisA247824.conjecture_2.R1.H1.R1.H2.R1",
+      "file": "reductions/OeisA247824.conjecture_2.R1.H1.R1.H2.R1.lean",
+      "source_sha256": "d0e5dabd69da7c640e673b5e045c551b0ada95e5137b18f7f593ea6a3d01979a",
+      "receipt_sha256": "6ca41b54aeec539e4bd322a4a748c5f070d565adb38bef928fd1cab7e7e8dc60"
+    },
+    {
+      "problem": "OeisA247824.conjecture_2.R1.H1.R1.H2.R1.H1",
+      "file": "proofs/OeisA247824.conjecture_2.R1.H1.R1.H2.R1.H1.lean",
+      "source_sha256": "7490bbc3b37a862bd1376ffc52ddf57d7a8d406c6da55ea5bcaad9e743c68aa5",
+      "receipt_sha256": "46b3ebec9e2dbd903a6a8283a70fbc493b76ffcf71b81e08e3e6c00a75563039"
+    },
+    {
+      "problem": "OeisA247824.conjecture_2.R1.H1.R1.H2.R1.H2.R1",
+      "file": "reductions/OeisA247824.conjecture_2.R1.H1.R1.H2.R1.H2.R1.lean",
+      "source_sha256": "9412e939367bce7692269433d829079173e8a4fead652361eecd94debe9d0498",
+      "receipt_sha256": "35f47fa6306028f76b2b981c9b6f34f030137645cab3b9318d03f4a7e5a6401c"
+    },
+    {
+      "problem": "OeisA247824.conjecture_2.R1.H1.R1.H2.R1.H2.R1.H1",
+      "file": "proofs/OeisA247824.conjecture_2.R1.H1.R1.H2.R1.H2.R1.H1.lean",
+      "source_sha256": "3574d07dff707441a2d0dda73b3cbd0f3f996936c3adc70a59eab0e6c0ba1600",
+      "receipt_sha256": "cef54373d2dcafee22602dd1739f3fe400cefdd88b6ac614693fa06a7f5bcc56"
+    },
+    {
+      "problem": "OeisA247824.conjecture_2.R1.H1.R1.H2.R1.H2.R1.H2.R1",
+      "file": "reductions/OeisA247824.conjecture_2.R1.H1.R1.H2.R1.H2.R1.H2.R1.lean",
+      "source_sha256": "effe37aa5558446ddaf7787da8b8caf903440086db2b52cfadd4400c70c93f3b",
+      "receipt_sha256": "a2759cc2cfe7a13f0f4852e5f3ad66d6c94404d86f8d7b0a290919d72bcf906b"
+    },
+    {
+      "problem": "OeisA247824.conjecture_2.R1.H1.R1.H2.R1.H2.R1.H2.R1.H1",
+      "file": "proofs/OeisA247824.conjecture_2.R1.H1.R1.H2.R1.H2.R1.H2.R1.H1.lean",
+      "source_sha256": "faae0522ec61f6aadfe89dd2c30cbd84e09762c3a285e033bbc8a7d51aa68ea0",
+      "receipt_sha256": "5d698999a0172d362fd5ab7ddaaedc2e7d4e768c3197a2cb1d86ef6613e97d7c"
+    },
+    {
+      "problem": "OeisA247824.conjecture_2.R1.H1.R1.H2.R1.H2.R1.H2.R1.H2",
+      "file": "proofs/OeisA247824.conjecture_2.R1.H1.R1.H2.R1.H2.R1.H2.R1.H2.lean",
+      "source_sha256": "aa9a0519affa6755008f72e678d2710de7be948b81b1060b957d62f7ce2c83fd",
+      "receipt_sha256": "42d730f8874e7d24769dcf04d775bfe45da340ea51e82101afe30398e8bafdab"
+    },
+    {
+      "problem": "OeisA247824.conjecture_2.R1.H1.R1.H2.R1.H2.R1.H2.R1.H3",
+      "file": "proofs/OeisA247824.conjecture_2.R1.H1.R1.H2.R1.H2.R1.H2.R1.H3.lean",
+      "source_sha256": "6a366b2f6154056552e7d8e376881391f2ff164700c59a99d48afa0107753e01",
+      "receipt_sha256": "398f62eddb8c87e17f49a513dce06d4d7a38020730c07befc0165e3ff02f4806"
+    },
+    {
+      "problem": "OeisA247824.conjecture_2.R1.H1.R1.H2.R1.H2.R1.H2.R1.H4",
+      "file": "proofs/OeisA247824.conjecture_2.R1.H1.R1.H2.R1.H2.R1.H2.R1.H4.lean",
+      "source_sha256": "fdb8505aa656d92d2e89553a44a13a71d6929202227fc2b08e7c433f448adf82",
+      "receipt_sha256": "00b76378d32226f6bd92e813a16a07993ad713dd1e3acfdefadd4b42e6e5d64b"
+    },
+    {
+      "problem": "OeisA247824.conjecture_2.R1.H1.R1.H2.R1.H2.R1.H3.R1",
+      "file": "reductions/OeisA247824.conjecture_2.R1.H1.R1.H2.R1.H2.R1.H3.R1.lean",
+      "source_sha256": "8c8baeafb1a97dcf02349ec7a9af7763a1c47eb321482694abb99269d3c93fb3",
+      "receipt_sha256": "5d0baaf2b73c02b7369b76b798ba4948394417ba5138bd29e8aefd4a8d42e53f"
+    },
+    {
+      "problem": "OeisA247824.conjecture_2.R1.H1.R1.H2.R1.H2.R1.H3.R1.H1",
+      "file": "proofs/OeisA247824.conjecture_2.R1.H1.R1.H2.R1.H2.R1.H3.R1.H1.lean",
+      "source_sha256": "e020b91a03a7b12c7c80c220b16d576b71bb5e5106602682a2cf7aafe7bfaaef",
+      "receipt_sha256": "22a46aeddaffead9ac2e6d2490c55d3bf02c2795d51d8110900a0b03dff1c112"
+    },
+    {
+      "problem": "OeisA247824.conjecture_2.R1.H1.R1.H2.R1.H2.R1.H3.R1.H2",
+      "file": "proofs/OeisA247824.conjecture_2.R1.H1.R1.H2.R1.H2.R1.H3.R1.H2.lean",
+      "source_sha256": "74c8b29ea1f6f7e128e96681b20dd7fd91d51349bd371f1dc893e11aeea48f4c",
+      "receipt_sha256": "b27f0544da7c550b8e430d60515f8f9da789f85b5f9da99f4dffe2b33d7fa213"
+    },
+    {
+      "problem": "OeisA247824.conjecture_2.R1.H1.R1.H2.R1.H2.R1.H3.R1.H3",
+      "file": "proofs/OeisA247824.conjecture_2.R1.H1.R1.H2.R1.H2.R1.H3.R1.H3.lean",
+      "source_sha256": "ea06a8f9ef36da3b9047f9eb74b3b1e68e7ce8690560394f47dec546d13e94c6",
+      "receipt_sha256": "b3357c2faae91f389ac9c1946392928c20876febfd9b9eac16133bd8908e8c02"
+    },
+    {
+      "problem": "OeisA247824.conjecture_2.R1.H1.R1.H2.R1.H2.R1.H3.R1.H4",
+      "file": "proofs/OeisA247824.conjecture_2.R1.H1.R1.H2.R1.H2.R1.H3.R1.H4.lean",
+      "source_sha256": "2caa92abeeecff1fa35495f06eb72a07240f414ab74ab3a0c19e277dc561eac4",
+      "receipt_sha256": "135f99c57e1cfe4dfa2fc6523beec7427733e6badaf91162b187665d7b8ae505"
+    },
+    {
+      "problem": "OeisA247824.conjecture_2.R1.H1.R1.H2.R1.H3",
+      "file": "proofs/OeisA247824.conjecture_2.R1.H1.R1.H2.R1.H3.lean",
+      "source_sha256": "1acdc977828409a042a4e282f607dfff83fda39b6bcaefa387129027f106caf5",
+      "receipt_sha256": "790d5308763e45d845514a3752977eacd81edddc977e21a8f4d239cc664a2cd8"
+    }
+  ]
+}
